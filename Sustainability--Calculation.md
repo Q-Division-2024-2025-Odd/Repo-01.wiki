@@ -1,2 +1,0 @@
- Emboided Energy Calculation :
-
